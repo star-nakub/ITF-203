@@ -1,7 +1,6 @@
 """Lab ITF"""
 def main():
-    """code"""
-    print("Hello World! EIEI")
+    print("Hello World!")
 main()
 #aaaa
 #asfokjasnfo
